@@ -1,0 +1,243 @@
+[
+{
+  "model": "store.customer",
+  "pk": 5,
+  "fields": {
+    "name": "Анна Смирнова",
+    "email": "anna@example.com",
+    "phone": "+7 900 111-22-33",
+    "created_at": "2026-06-16T13:11:50.996Z"
+  }
+},
+{
+  "model": "store.customer",
+  "pk": 6,
+  "fields": {
+    "name": "Пётр Иванов",
+    "email": "petr@example.com",
+    "phone": "+7 900 444-55-66",
+    "created_at": "2026-06-16T13:11:51.003Z"
+  }
+},
+{
+  "model": "store.customer",
+  "pk": 7,
+  "fields": {
+    "name": "Ольга Кузнецова",
+    "email": "olga@example.com",
+    "phone": "+7 901 222-33-44",
+    "created_at": "2026-06-16T13:11:51.010Z"
+  }
+},
+{
+  "model": "store.customer",
+  "pk": 8,
+  "fields": {
+    "name": "Дмитрий Соколов",
+    "email": "dmitry@example.com",
+    "phone": "+7 902 555-66-77",
+    "created_at": "2026-06-16T13:11:51.017Z"
+  }
+},
+{
+  "model": "store.customer",
+  "pk": 9,
+  "fields": {
+    "name": "Елена Морозова",
+    "email": "elena@example.com",
+    "phone": "",
+    "created_at": "2026-06-16T13:11:51.024Z"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 7,
+  "fields": {
+    "name": "Наушники",
+    "price": "4990.00",
+    "description": "",
+    "in_stock": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 8,
+  "fields": {
+    "name": "Клавиатура",
+    "price": "2500.00",
+    "description": "",
+    "in_stock": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 9,
+  "fields": {
+    "name": "Мышь",
+    "price": "1200.00",
+    "description": "",
+    "in_stock": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 10,
+  "fields": {
+    "name": "Монитор",
+    "price": "15990.00",
+    "description": "",
+    "in_stock": false
+  }
+},
+{
+  "model": "store.product",
+  "pk": 11,
+  "fields": {
+    "name": "Веб-камера",
+    "price": "3200.00",
+    "description": "",
+    "in_stock": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 12,
+  "fields": {
+    "name": "Колонки",
+    "price": "2790.00",
+    "description": "",
+    "in_stock": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 13,
+  "fields": {
+    "name": "SSD 1TB",
+    "price": "7990.00",
+    "description": "",
+    "in_stock": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 14,
+  "fields": {
+    "name": "Коврик",
+    "price": "590.00",
+    "description": "",
+    "in_stock": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 15,
+  "fields": {
+    "name": "USB-хаб",
+    "price": "1490.00",
+    "description": "",
+    "in_stock": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 16,
+  "fields": {
+    "name": "Микрофон",
+    "price": "5600.00",
+    "description": "",
+    "in_stock": false
+  }
+},
+{
+  "model": "store.cart",
+  "pk": 7,
+  "fields": {
+    "customer": 5,
+    "status": "paid",
+    "created_at": "2026-06-16T13:11:51.119Z",
+    "products": [
+      8,
+      9,
+      7
+    ]
+  }
+},
+{
+  "model": "store.cart",
+  "pk": 8,
+  "fields": {
+    "customer": 6,
+    "status": "new",
+    "created_at": "2026-06-16T13:11:51.133Z",
+    "products": [
+      13,
+      10
+    ]
+  }
+},
+{
+  "model": "store.cart",
+  "pk": 9,
+  "fields": {
+    "customer": 7,
+    "status": "shipped",
+    "created_at": "2026-06-16T13:11:51.148Z",
+    "products": [
+      14,
+      12
+    ]
+  }
+},
+{
+  "model": "store.cart",
+  "pk": 10,
+  "fields": {
+    "customer": 8,
+    "status": "new",
+    "created_at": "2026-06-16T13:11:51.165Z",
+    "products": [
+      15,
+      11,
+      16
+    ]
+  }
+},
+{
+  "model": "store.cart",
+  "pk": 11,
+  "fields": {
+    "customer": 9,
+    "status": "cancelled",
+    "created_at": "2026-06-16T13:11:51.182Z",
+    "products": [
+      9
+    ]
+  }
+},
+{
+  "model": "store.cart",
+  "pk": 12,
+  "fields": {
+    "customer": 5,
+    "status": "new",
+    "created_at": "2026-06-16T13:11:51.196Z",
+    "products": [
+      15,
+      8,
+      14,
+      12
+    ]
+  }
+},
+{
+  "model": "store.cart",
+  "pk": 13,
+  "fields": {
+    "customer": 7,
+    "status": "paid",
+    "created_at": "2026-06-16T13:11:51.210Z",
+    "products": []
+  }
+}
+]
